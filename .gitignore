@@ -1,0 +1,24 @@
+# SoloMarketer site — secret guard
+# This repo is PUBLIC on GitHub Pages, so ANY file committed here is
+# visible to the whole world. Never commit secrets. These rules make
+# sure an accidental drop (token file, key, env file) can't get pushed.
+
+# API secrets & tokens (common names from this project's tooling)
+client_secret*.json
+*_token*.json
+*token*.json
+.env
+.env.*
+secrets/
+
+# Keys & certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+
+# Local junk
+*.log
+.DS_Store
+Thumbs.db
